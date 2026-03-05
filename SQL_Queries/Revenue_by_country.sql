@@ -1,0 +1,43 @@
+BEGIN TRANSACTION;
+CREATE TABLE IF NOT EXISTS "Revenue_by_country" (
+	"Country"	TEXT,
+	"Total_Revenue"	
+);
+INSERT INTO "Revenue_by_country" VALUES ('United Kingdom',3680989.464);
+INSERT INTO "Revenue_by_country" VALUES ('Germany',137946.33);
+INSERT INTO "Revenue_by_country" VALUES ('France',121978.94);
+INSERT INTO "Revenue_by_country" VALUES ('EIRE',105899.62);
+INSERT INTO "Revenue_by_country" VALUES ('Spain',29826.96);
+INSERT INTO "Revenue_by_country" VALUES ('Switzerland',29790.46);
+INSERT INTO "Revenue_by_country" VALUES ('Belgium',27839.11);
+INSERT INTO "Revenue_by_country" VALUES ('Portugal',20408.77);
+INSERT INTO "Revenue_by_country" VALUES ('Norway',18123.26);
+INSERT INTO "Revenue_by_country" VALUES ('Netherlands',15578.9);
+INSERT INTO "Revenue_by_country" VALUES ('Australia',12712.24);
+INSERT INTO "Revenue_by_country" VALUES ('Italy',11952.87);
+INSERT INTO "Revenue_by_country" VALUES ('Channel Islands',10986.73);
+INSERT INTO "Revenue_by_country" VALUES ('Finland',10105.46);
+INSERT INTO "Revenue_by_country" VALUES ('Denmark',7638.78);
+INSERT INTO "Revenue_by_country" VALUES ('Cyprus',7372.36);
+INSERT INTO "Revenue_by_country" VALUES ('Austria',6682.09);
+INSERT INTO "Revenue_by_country" VALUES ('Sweden',5582.59);
+INSERT INTO "Revenue_by_country" VALUES ('Poland',4887.38);
+INSERT INTO "Revenue_by_country" VALUES ('Singapore',4774.93);
+INSERT INTO "Revenue_by_country" VALUES ('Israel',3647.08);
+INSERT INTO "Revenue_by_country" VALUES ('Iceland',3314.73);
+INSERT INTO "Revenue_by_country" VALUES ('Greece',3278.23);
+INSERT INTO "Revenue_by_country" VALUES ('USA',2800.35);
+INSERT INTO "Revenue_by_country" VALUES ('Japan',2658.59);
+INSERT INTO "Revenue_by_country" VALUES ('Unspecified',2159.5);
+INSERT INTO "Revenue_by_country" VALUES ('Canada',1982.04);
+INSERT INTO "Revenue_by_country" VALUES ('Malta',1481.27);
+INSERT INTO "Revenue_by_country" VALUES ('United Arab Emirates',1281.34);
+INSERT INTO "Revenue_by_country" VALUES ('Lithuania',1266.86);
+INSERT INTO "Revenue_by_country" VALUES ('European Community',983.55);
+INSERT INTO "Revenue_by_country" VALUES ('Lebanon',952.88);
+INSERT INTO "Revenue_by_country" VALUES ('Brazil',869.4);
+INSERT INTO "Revenue_by_country" VALUES ('RSA',734.36);
+INSERT INTO "Revenue_by_country" VALUES ('Czech Republic',594.54);
+INSERT INTO "Revenue_by_country" VALUES ('Bahrain',248.3);
+INSERT INTO "Revenue_by_country" VALUES ('Saudi Arabia',145.92);
+COMMIT;
