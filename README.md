@@ -1,4 +1,4 @@
-## Eccomerce Sales Revenue Analysis
+## Ecommerce Sales Revenue Analysis
 
 ## Project Overview
 This project analyzes ecommerce transaction data to understand revenue trends, customer purchasing behavior, and product performance.
